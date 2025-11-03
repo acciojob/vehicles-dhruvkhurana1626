@@ -20,6 +20,30 @@ public class Car extends Vehicle {
         this.seats = seats;
     }
 
+    public int getDoors() {
+        return doors;
+    }
+
+    public int getGears() {
+        return gears;
+    }
+
+    public String getType() {
+        return type;
+    }
+
+    public int getWheels() {
+        return wheels;
+    }
+
+    public boolean isManual() {
+        return isManual;
+    }
+
+    public int getSeats() {
+        return seats;
+    }
+
     public void changeGear(int newGear){
         this.currentGear = newGear;
         System.out.println("changeGear method called - The gear is changed to: " + currentGear);

@@ -10,6 +10,16 @@ public class F1 extends Car {
         super(name,4,1,6,false,"F1",1);
     }
 
+    @Override
+    public String getName() {
+        return name;
+    }
+
+    @Override
+    public boolean isManual() {
+        return isManual;
+    }
+
     public void accelerate(int rate){
         int newSpeed = getCurrentSpeed() + rate;
 
